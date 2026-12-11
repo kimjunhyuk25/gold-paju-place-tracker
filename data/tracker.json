@@ -1118,6 +1118,13 @@
       "direction": null,
       "review": null,
       "adStatus": "on"
+    },
+    "2026-12-09": {
+      "inflow": 24,
+      "call": 8,
+      "direction": null,
+      "review": null,
+      "adStatus": "on"
     }
   }
 }
